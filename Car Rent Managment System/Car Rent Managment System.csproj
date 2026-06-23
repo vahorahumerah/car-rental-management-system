@@ -1,0 +1,489 @@
+﻿<Project ToolsVersion="15.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\build\net46\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props" Condition="Exists('..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\build\net46\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props')" />
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>
+    </ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{89160051-C39D-4A1D-A048-AC4A2E2C5B1C}</ProjectGuid>
+    <ProjectTypeGuids>{349c5851-65df-11da-9384-00065b846f21};{fae04ec0-301f-11d3-bf4b-00c04f79efbc}</ProjectTypeGuids>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>Car_Rent_Managment_System</RootNamespace>
+    <AssemblyName>Car Rent Managment System</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <UseIISExpress>true</UseIISExpress>
+    <Use64BitIISExpress />
+    <IISExpressSSLPort />
+    <IISExpressAnonymousAuthentication />
+    <IISExpressWindowsAuthentication />
+    <IISExpressUseClassicPipelineMode />
+    <UseGlobalApplicationHostFile />
+    <NuGetPackageImportStamp>
+    </NuGetPackageImportStamp>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Web.DynamicData" />
+    <Reference Include="System.Web.Entity" />
+    <Reference Include="System.Web.ApplicationServices" />
+    <Reference Include="System.ComponentModel.DataAnnotations" />
+    <Reference Include="System" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="System.Web.Extensions" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.EnterpriseServices" />
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="Microsoft.CodeDom.Providers.DotNetCompilerPlatform">
+      <HintPath>..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\lib\net45\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="About.aspx" />
+    <Content Include="AdminAddDriver.aspx" />
+    <Content Include="AdminBookings.aspx" />
+    <Content Include="AdminFeedback.aspx" />
+    <Content Include="AdminHome.aspx" />
+    <Content Include="AdminLoginPage.aspx" />
+    <Content Include="images\016a0285-5267-469d-99d8-10be2677e72c.jpg" />
+    <Content Include="images\0380d152-ba16-482e-9db3-a270de214dd7.jpg" />
+    <Content Include="images\0c1e1fba-43bb-4da5-96b1-fcbc2e9f2ea9.jfif" />
+    <Content Include="images\1.jpg" />
+    <Content Include="images\10.jpg" />
+    <Content Include="images\10f553fd-77ff-4816-b77c-c27720420ddb.jpg" />
+    <Content Include="images\11.jpg" />
+    <Content Include="images\142b4ec7-d859-4e58-8edf-fab6481b8fe5.jpg" />
+    <Content Include="images\1b2e87b1-6c8e-4076-a2ad-b6532f471204.jpg" />
+    <Content Include="images\2.png" />
+    <Content Include="images\2efb7ef9-624e-4ac7-b77a-91bf9536646d.jfif" />
+    <Content Include="images\3.png" />
+    <Content Include="images\376ec4db-e599-4dc5-87cf-150af860530e.jpg" />
+    <Content Include="images\4.jpg" />
+    <Content Include="images\5.jpg" />
+    <Content Include="images\5f773075-e0f2-4696-8273-72f5337ac664.jfif" />
+    <Content Include="images\6.jpg" />
+    <Content Include="images\638990980552288886.jpg" />
+    <Content Include="images\69e2e6d0-f1ba-4eac-a058-bb78a19329af.jpg" />
+    <Content Include="images\7.jpg" />
+    <Content Include="images\71c3f2ce-dc2b-4042-a6b1-1e39b466abbf.jfif" />
+    <Content Include="images\73bdb2a7-33a2-47cc-9059-fe591dae8aa6.jfif" />
+    <Content Include="images\77c6fa10-8089-4297-8751-0a7d6158cebf.jfif" />
+    <Content Include="images\8.jpg" />
+    <Content Include="images\8839c3b2-f13b-4e90-a960-42f1b15edc95.jfif" />
+    <Content Include="images\9.jpg" />
+    <Content Include="images\91f57ebe-e71c-47f8-acc7-75062f0a414a.jfif" />
+    <Content Include="images\931558c5-256d-47fb-b999-a90da8c84cfa.jfif" />
+    <Content Include="images\99497096-83df-47ca-ba57-6b71020934d2.jpg" />
+    <Content Include="images\99bedc06-edbc-4822-a9cf-f31794471f4e.jpg" />
+    <Content Include="images\a1e5f1d3-a934-42d4-af7b-d9f0263ee831.jpg" />
+    <Content Include="images\acde1647-ce51-41d5-a5d7-240295214be9.jfif" />
+    <Content Include="images\c977bb65-9761-43b1-ad44-f51a0be7e842.jpg" />
+    <Content Include="images\car_road_hd_by_shiftgraphix_da852kg-fullview.jpg" />
+    <Content Include="images\cdd161ef-ac58-4816-9b1a-3c52c395023c.jpg" />
+    <Content Include="images\dd803002-118d-4952-834f-192664e5dddf.jpg" />
+    <Content Include="images\e59ba6f5-a006-44ba-bfe0-917ed9379526.jfif" />
+    <Content Include="images\f5fda36c-e843-417e-8d15-60a10831c409.jfif" />
+    <Content Include="images\fe4525b5-878a-46cc-b38f-d91b289c7b35.jfif" />
+    <Content Include="images\pexels-garvin-st-villier-719266-3972755.jpg" />
+    <Content Include="images\pexels-lynxexotics-3802510.jpg" />
+    <Content Include="images\photo-1503376780353-7e6692767b70.jpg" />
+    <Content Include="RatingList.aspx" />
+    <Content Include="AdminReports.aspx" />
+    <Content Include="App_Data\Database1.mdf" />
+    <Content Include="App_Data\Database1_log.ldf">
+      <DependentUpon>Database1.mdf</DependentUpon>
+    </Content>
+    <Content Include="App_Data\Database2.mdf" />
+    <Content Include="App_Data\Database2_log.ldf">
+      <DependentUpon>Database2.mdf</DependentUpon>
+    </Content>
+    <Content Include="AssignedRides.aspx" />
+    <Content Include="Booking.aspx" />
+    <Content Include="BookingHistory.aspx" />
+    <Content Include="CarDetails.aspx" />
+    <Content Include="CarList.aspx" />
+    <Content Include="Contact.aspx" />
+    <Content Include="content\costom.css" />
+    <Content Include="Cdash.aspx" />
+    <Content Include="CustomerDetails.aspx" />
+    <Content Include="CustomerHome.aspx" />
+    <Content Include="CustomerMasterPage.aspx" />
+    <Content Include="CustomerProfile.aspx" />
+    <Content Include="DriverProfile.aspx" />
+    <Content Include="DriverDetails.aspx" />
+    <Content Include="DriverHome.aspx" />
+    <Content Include="DriverRides.aspx" />
+    <Content Include="Feedback.aspx" />
+    <Content Include="Global.asax" />
+    <Content Include="Home.aspx" />
+    <Content Include="images\96cf34db-41fc-483b-bd49-83702975a2d1.jfif" />
+    <Content Include="images\backgroun car.jpg" />
+    <Content Include="images\c8a13e72-c8c6-4e68-bcd4-accd25a3fc8d.jfif" />
+    <Content Include="images\ertiga.jfif" />
+    <Content Include="images\Honda City %282022, Silver%29.jfif" />
+    <Content Include="images\Hyundai i20 %282024, Red%29.jfif" />
+    <Content Include="images\Mahindra XUV 700 %282024, Black%29.jfif" />
+    <Content Include="images\man4.jpg" />
+    <Content Include="images\mann.jpg" />
+    <Content Include="images\Maruti Suzuki Baleno %282022, Blue%29.jfif" />
+    <Content Include="images\Maruti Suzuki Ertiga %282021, Black%29.jfif" />
+    <Content Include="images\Maruti Suzuki Ertiga %282021, Blue%29.jfif" />
+    <Content Include="images\Maruti Suzuki Swift Dzire %282022, White%29.jfif" />
+    <Content Include="images\Maruty.ipg.jfif" />
+    <Content Include="images\Maruty.jfif" />
+    <Content Include="images\ramesh.jfif" />
+    <Content Include="images\suresh.jfif" />
+    <Content Include="images\Tata Nexon %282023, Grey%29.jfif" />
+    <Content Include="images\thar.jpg" />
+    <Content Include="images\Toyota Innova Crysta %282023, Black%29.jfif" />
+    <Content Include="images\toyota.jfif" />
+    <Content Include="Login.aspx" />
+    <Content Include="Logout.aspx" />
+    <Content Include="AdminCarManagement.aspx" />
+    <Content Include="MyBookings.aspx" />
+    <Content Include="Payment.aspx" />
+    <Content Include="Profile.aspx" />
+    <Content Include="Ratings.aspx" />
+    <Content Include="Script\custom.js" />
+    <Content Include="Web.config" />
+    <Content Include="Registration.aspx" />
+    <Content Include="ManageUsers.aspx" />
+    <Content Include="Admin ManageData.aspx" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="About.aspx.cs">
+      <DependentUpon>About.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="About.aspx.designer.cs">
+      <DependentUpon>About.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="AdminAddDriver.aspx.cs">
+      <DependentUpon>AdminAddDriver.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="AdminAddDriver.aspx.designer.cs">
+      <DependentUpon>AdminAddDriver.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="AdminBookings.aspx.cs">
+      <DependentUpon>AdminBookings.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="AdminBookings.aspx.designer.cs">
+      <DependentUpon>AdminBookings.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="AdminFeedback.aspx.cs">
+      <DependentUpon>AdminFeedback.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="AdminFeedback.aspx.designer.cs">
+      <DependentUpon>AdminFeedback.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="AdminHome.aspx.cs">
+      <DependentUpon>AdminHome.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="AdminHome.aspx.designer.cs">
+      <DependentUpon>AdminHome.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="AdminLoginPage.aspx.cs">
+      <DependentUpon>AdminLoginPage.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="AdminLoginPage.aspx.designer.cs">
+      <DependentUpon>AdminLoginPage.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="RatingList.aspx.cs">
+      <DependentUpon>RatingList.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="RatingList.aspx.designer.cs">
+      <DependentUpon>RatingList.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="AdminReports.aspx.cs">
+      <DependentUpon>AdminReports.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="AdminReports.aspx.designer.cs">
+      <DependentUpon>AdminReports.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="AssignedRides.aspx.cs">
+      <DependentUpon>AssignedRides.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="AssignedRides.aspx.designer.cs">
+      <DependentUpon>AssignedRides.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Booking.aspx.cs">
+      <DependentUpon>Booking.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Booking.aspx.designer.cs">
+      <DependentUpon>Booking.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="BookingHistory.aspx.cs">
+      <DependentUpon>BookingHistory.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="BookingHistory.aspx.designer.cs">
+      <DependentUpon>BookingHistory.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="CarDetails.aspx.cs">
+      <DependentUpon>CarDetails.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="CarDetails.aspx.designer.cs">
+      <DependentUpon>CarDetails.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="CarList.aspx.cs">
+      <DependentUpon>CarList.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="CarList.aspx.designer.cs">
+      <DependentUpon>CarList.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Cdash.aspx.cs">
+      <DependentUpon>Cdash.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Cdash.aspx.designer.cs">
+      <DependentUpon>Cdash.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Contact.aspx.cs">
+      <DependentUpon>Contact.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Contact.aspx.designer.cs">
+      <DependentUpon>Contact.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="CustomerDetails.aspx.cs">
+      <DependentUpon>CustomerDetails.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="CustomerDetails.aspx.designer.cs">
+      <DependentUpon>CustomerDetails.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="CustomerHome.aspx.cs">
+      <DependentUpon>CustomerHome.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="CustomerHome.aspx.designer.cs">
+      <DependentUpon>CustomerHome.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="CustomerMasterPage.aspx.cs">
+      <DependentUpon>CustomerMasterPage.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="CustomerMasterPage.aspx.designer.cs">
+      <DependentUpon>CustomerMasterPage.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="CustomerProfile.aspx.cs">
+      <DependentUpon>CustomerProfile.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="CustomerProfile.aspx.designer.cs">
+      <DependentUpon>CustomerProfile.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="DriverProfile.aspx.cs">
+      <DependentUpon>DriverProfile.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="DriverProfile.aspx.designer.cs">
+      <DependentUpon>DriverProfile.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="DriverDetails.aspx.cs">
+      <DependentUpon>DriverDetails.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="DriverDetails.aspx.designer.cs">
+      <DependentUpon>DriverDetails.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="DriverHome.aspx.cs">
+      <DependentUpon>DriverHome.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="DriverHome.aspx.designer.cs">
+      <DependentUpon>DriverHome.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="DriverRides.aspx.cs">
+      <DependentUpon>DriverRides.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="DriverRides.aspx.designer.cs">
+      <DependentUpon>DriverRides.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Feedback.aspx.cs">
+      <DependentUpon>Feedback.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Feedback.aspx.designer.cs">
+      <DependentUpon>Feedback.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Global.asax.cs">
+      <DependentUpon>Global.asax</DependentUpon>
+    </Compile>
+    <Compile Include="Home.aspx.cs">
+      <DependentUpon>Home.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Home.aspx.designer.cs">
+      <DependentUpon>Home.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Login.aspx.cs">
+      <DependentUpon>Login.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Login.aspx.designer.cs">
+      <DependentUpon>Login.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Logout.aspx.cs">
+      <DependentUpon>Logout.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Logout.aspx.designer.cs">
+      <DependentUpon>Logout.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="AdminCarManagement.aspx.cs">
+      <DependentUpon>AdminCarManagement.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="AdminCarManagement.aspx.designer.cs">
+      <DependentUpon>AdminCarManagement.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="MyBookings.aspx.cs">
+      <DependentUpon>MyBookings.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="MyBookings.aspx.designer.cs">
+      <DependentUpon>MyBookings.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Payment.aspx.cs">
+      <DependentUpon>Payment.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Payment.aspx.designer.cs">
+      <DependentUpon>Payment.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Profile.aspx.cs">
+      <DependentUpon>Profile.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Profile.aspx.designer.cs">
+      <DependentUpon>Profile.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Ratings.aspx.cs">
+      <DependentUpon>Ratings.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Ratings.aspx.designer.cs">
+      <DependentUpon>Ratings.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Registration.aspx.cs">
+      <DependentUpon>Registration.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Registration.aspx.designer.cs">
+      <DependentUpon>Registration.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ManageUsers.aspx.cs">
+      <DependentUpon>ManageUsers.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ManageUsers.aspx.designer.cs">
+      <DependentUpon>ManageUsers.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Admin ManageData.aspx.cs">
+      <DependentUpon>Admin ManageData.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Admin ManageData.aspx.designer.cs">
+      <DependentUpon>Admin ManageData.aspx</DependentUpon>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="images\220031b0-f1c1-4b56-9f84-d713949b8150.webp" />
+    <Content Include="images\c4cee321-9499-4ce3-bbdd-a23f3bd73972.webp" />
+    <Content Include="images\man3.avif" />
+    <Content Include="images\1a04d335-ec0d-4b9b-9bcc-2f6cefcf4dd8.avif" />
+    <Content Include="images\78455b61-224c-4e9a-baef-02f77384a7b0.avif" />
+    <Content Include="images\c0cce2e0-50ad-4f0f-a7e7-f0e057933c7a.avif" />
+    <Content Include="images\d2f96797-46de-443c-8de8-54a89de03a71.webp" />
+    <Content Include="images\contct.jpg.crdownload" />
+    <None Include="packages.config" />
+    <None Include="Web.Debug.config">
+      <DependentUpon>Web.config</DependentUpon>
+    </None>
+    <None Include="Web.Release.config">
+      <DependentUpon>Web.config</DependentUpon>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="Models\" />
+  </ItemGroup>
+  <PropertyGroup>
+    <VisualStudioVersion Condition="'$(VisualStudioVersion)' == ''">10.0</VisualStudioVersion>
+    <VSToolsPath Condition="'$(VSToolsPath)' == ''">$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)</VSToolsPath>
+  </PropertyGroup>
+  <Import Project="$(MSBuildBinPath)\Microsoft.CSharp.targets" />
+  <Import Project="$(VSToolsPath)\WebApplications\Microsoft.WebApplication.targets" Condition="'$(VSToolsPath)' != ''" />
+  <Import Project="$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v10.0\WebApplications\Microsoft.WebApplication.targets" Condition="false" />
+  <ProjectExtensions>
+    <VisualStudio>
+      <FlavorProperties GUID="{349c5851-65df-11da-9384-00065b846f21}">
+        <WebProjectProperties>
+          <UseIIS>True</UseIIS>
+          <AutoAssignPort>True</AutoAssignPort>
+          <DevelopmentServerPort>55164</DevelopmentServerPort>
+          <DevelopmentServerVPath>/</DevelopmentServerVPath>
+          <IISUrl>http://localhost:55164/</IISUrl>
+          <NTLMAuthentication>False</NTLMAuthentication>
+          <UseCustomServer>False</UseCustomServer>
+          <CustomServerUrl>
+          </CustomServerUrl>
+          <SaveServerSettingsInUserFile>False</SaveServerSettingsInUserFile>
+        </WebProjectProperties>
+      </FlavorProperties>
+    </VisualStudio>
+  </ProjectExtensions>
+  <Target Name="EnsureNuGetPackageBuildImports" BeforeTargets="PrepareForBuild">
+    <PropertyGroup>
+      <ErrorText>This project references NuGet package(s) that are missing on this computer. Use NuGet Package Restore to download them.  For more information, see http://go.microsoft.com/fwlink/?LinkID=322105. The missing file is {0}.</ErrorText>
+    </PropertyGroup>
+    <Error Condition="!Exists('..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\build\net46\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\build\net46\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props'))" />
+  </Target>
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>
